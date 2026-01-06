@@ -1,0 +1,60 @@
+2026-01-07T04:06:11.125100+0800 | ERROR | division by zero | __main__ | <module> | 9 | Traceback (most recent call last):
+
+> File "e:\Python-Loguru\src\07_exception.py", line 7, in <module>
+    1 / 0
+
+ZeroDivisionError: division by zero
+
+Traceback (most recent call last):
+
+> File "e:\Python-Loguru\src\07_exception.py", line 7, in <module>
+    1 / 0
+
+ZeroDivisionError: division by zero
+2026-01-07T04:06:11.126096+0800 | ERROR | An error has been caught in function '<module>', process 'MainProcess' (1920), thread 'MainThread' (5356): | __main__ | <module> | 11 | Traceback (most recent call last):
+
+> File "e:\Python-Loguru\src\07_exception.py", line 12, in <module>
+    1 / 0
+
+ZeroDivisionError: division by zero
+
+Traceback (most recent call last):
+
+> File "e:\Python-Loguru\src\07_exception.py", line 12, in <module>
+    1 / 0
+
+ZeroDivisionError: division by zero
+2026-01-07T04:06:11.127009+0800 | WARNING | An error has been caught in function '<module>', process 'MainProcess' (1920), thread 'MainThread' (5356): | __main__ | <module> | 14 | Traceback (most recent call last):
+
+> File "e:\Python-Loguru\src\07_exception.py", line 15, in <module>
+    1 / 0
+
+ZeroDivisionError: division by zero
+
+Traceback (most recent call last):
+
+> File "e:\Python-Loguru\src\07_exception.py", line 15, in <module>
+    1 / 0
+
+ZeroDivisionError: division by zero
+2026-01-07T04:06:11.127554+0800 | WARNING | An error has been caught in function '<module>', process 'MainProcess' (1920), thread 'MainThread' (5356): | __main__ | <module> | 21 | Traceback (most recent call last):
+
+> File "e:\Python-Loguru\src\07_exception.py", line 21, in <module>
+    test()
+    └ <function test at 0x000002A2C7109590>
+
+  File "e:\Python-Loguru\src\07_exception.py", line 19, in test
+    1 / 0
+
+ZeroDivisionError: division by zero
+
+Traceback (most recent call last):
+
+> File "e:\Python-Loguru\src\07_exception.py", line 21, in <module>
+    test()
+    └ <function test at 0x000002A2C7109590>
+
+  File "e:\Python-Loguru\src\07_exception.py", line 19, in test
+    1 / 0
+
+ZeroDivisionError: division by zero

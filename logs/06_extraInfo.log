@@ -1,0 +1,10 @@
+2026-01-07T04:01:10.396159+0800 | INFO | This is an info message | __main__ | <module> | 9 | {}
+2026-01-07T04:01:10.396644+0800 | WARNING | This is a warning message | __main__ | <module> | 12 | {}
+2026-01-07T04:01:10.396845+0800 | ERROR | This is an error message | __main__ | <module> | 13 | {}
+2026-01-07T04:01:10.397005+0800 | CRITICAL | This is a critical message | __main__ | <module> | 14 | {}
+2026-01-07T04:01:10.397205+0800 | INFO | msg from child | __main__ | <module> | 16 | {'foo': 'bar', 'hello': 'world'}
+2026-01-07T04:01:10.397418+0800 | INFO | msg from contextualize | __main__ | <module> | 19 | {'programmer': 'Albert', 'language': 'Python'}
+2026-01-07T04:01:10.397774+0800 | WARNING | msg from contextualize | __main__ | <module> | 22 | {'programmer': 'Albert', 'language': 'Python'}
+2026-01-07T04:01:10.398298+0800 | ERROR | msg from contextualize | __main__ | <module> | 23 | {'programmer': 'Albert', 'language': 'Python'}
+2026-01-07T04:01:10.398454+0800 | CRITICAL | msg from contextualize | __main__ | <module> | 24 | {'programmer': 'Albert', 'language': 'Python'}
+2026-01-07T04:01:10.398623+0800 | INFO | msg from test | __main__ | test | 28 | {'bar': 'baz'}

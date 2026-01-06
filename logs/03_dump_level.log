@@ -1,0 +1,4 @@
+2026-01-07 03:36:06.285 | INFO     | __main__:<module>:6 - This is an info message
+2026-01-07 03:36:06.285 | WARNING  | __main__:<module>:9 - This is a warning message
+2026-01-07 03:36:06.285 | ERROR    | __main__:<module>:10 - This is an error message
+2026-01-07 03:36:06.285 | CRITICAL | __main__:<module>:11 - This is a critical message

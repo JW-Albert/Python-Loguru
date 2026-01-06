@@ -1,0 +1,5 @@
+2026-01-07T03:46:31.126881+0800 | INFO | This is an info message | __main__ | <module> | 6
+2026-01-07T03:46:31.127187+0800 | DEBUG | This is a debug message | __main__ | <module> | 7
+2026-01-07T03:46:31.127399+0800 | WARNING | This is a warning message | __main__ | <module> | 9
+2026-01-07T03:46:31.127578+0800 | ERROR | This is an error message | __main__ | <module> | 10
+2026-01-07T03:46:31.127732+0800 | CRITICAL | This is a critical message | __main__ | <module> | 11

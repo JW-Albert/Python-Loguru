@@ -22,8 +22,3 @@ logger.error("This is an error message")
 
 # critical
 logger.critical("This is a critical message")
-
-
-# 指定輸出的檔案
-logger.add("logs/msg.log")
-logger.info("This is an info message")
